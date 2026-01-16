@@ -1,0 +1,5 @@
+{
+    "DefaultViewSettings_PluginDescription": "Set a default segment to be automatically applied when viewing reports.",
+    "DefaultViewSettings_DefaultSegment": "Default Segment",
+    "DefaultViewSettings_Description": "This segment will be automatically applied when viewing reports (only when no segment is already in the URL)."
+}
